@@ -49,7 +49,7 @@ Comportamiento relevante
 - Si hay errores léxicos el parser no intentará ejecutar (diseño actual). Errores sintácticos/semánticos se recogen y muestran.
 
 Archivos de documentación
-- Manual de usuario: `docs/Manual_Usuario.md`
+- Manual de usuario: `docs/Manual_Usuario`
 
 
 Soporte / mejoras sugeridas
