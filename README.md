@@ -50,7 +50,7 @@ Comportamiento relevante
 
 Archivos de documentación
 - Manual de usuario: `docs/Manual_Usuario.md`
-- Manual técnico/desarrollador: `docs/Manual_Tecnico.md`
+
 
 Soporte / mejoras sugeridas
 - Caso de uso: añadir exportación de reportes a HTML/PDF, vista previa de coordenadas al pasar el cursor, y tests adicionales de recuperación.
